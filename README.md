@@ -1,4 +1,4 @@
-# Vishnuvardhan Reddy — Portfolio
+# Vishnu Vardhan — Portfolio
 
 A single-page personal portfolio built with plain HTML, CSS and JavaScript.
 
@@ -14,7 +14,7 @@ resume.pdf            <- add your resume PDF here
 
 ## Editing
 
-- **Name, role, email:** search for `Vishnuvardhan Reddy` and `vardhanvishnu046046@gmail.com` in `index.html`.
+- **Name, role, email:** search for `Vishnu Vardhan` and `vardhanvishnu046046@gmail.com` in `index.html`.
 - **Skills:** the chip lists inside `#skills`.
 - **Projects:** the three `<article class="project">` blocks inside `#work`.
 - **Education / experience:** the `<li>` items inside `.timeline`.

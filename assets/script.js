@@ -106,7 +106,7 @@
 
   /* ---------- Rotating role ---------- */
   var rotator = document.getElementById("rotator");
-  var roles = ["Web Developer", "Student", "Front-End Designer", "Problem Solver"];
+  var roles = ["Frontend Developer", "Full-Stack Developer", "B.Tech CSE Student"];
 
   if (rotator && !reduceMotion) {
     var roleIndex = 0, charIndex = roles[0].length, deleting = false;
